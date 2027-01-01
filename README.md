@@ -49,7 +49,7 @@ Production platforms I've built and shipped:
 **Frontend**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,next,redux,tailwind,materialui,styledcomponents,bootstrap,html,css&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnext%2Credux%2Ctailwind%2Cmaterialui%2Cstyledcomponents%2Cbootstrap%2Chtml%2Ccss&theme=dark" />
   <img src="https://skillicons.dev/icons?i=ts,js,react,next,redux,tailwind,materialui,styledcomponents,bootstrap,html,css&theme=light" alt="TypeScript, JavaScript, React, Next.js, Redux, Tailwind CSS, Material UI, Styled Components, Bootstrap, HTML5, CSS3" />
 </picture>
 
@@ -58,7 +58,7 @@ TanStack Query · Context API · Axios · React Flow · AG Grid · SSR and CSR �
 **Backend and data**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,graphql,postgres,mongodb&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cgraphql%2Cpostgres%2Cmongodb&theme=dark" />
   <img src="https://skillicons.dev/icons?i=nodejs,express,graphql,postgres,mongodb&theme=light" alt="Node.js, Express, GraphQL, PostgreSQL, MongoDB" />
 </picture>
 
@@ -67,7 +67,7 @@ REST · JWT auth · Socket.IO
 **Infrastructure and tools**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,nginx,vercel,git,github,postman,figma,vscode&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux%2Cnginx%2Cvercel%2Cgit%2Cgithub%2Cpostman%2Cfigma%2Cvscode&theme=dark" />
   <img src="https://skillicons.dev/icons?i=linux,nginx,vercel,git,github,postman,figma,vscode&theme=light" alt="Linux, Nginx, Vercel, Git, GitHub, Postman, Figma, VS Code" />
 </picture>
 
