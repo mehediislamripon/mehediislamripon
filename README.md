@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://mehediislamripon.is-a.dev/"><img height="28" src="https://img.shields.io/badge/Portfolio-0B5A45?style=flat-square" alt="Portfolio" /></a>
-  <a href="https://drive.google.com/file/d/1o11O3P4HMP_PcnV477pmNVgR69uaL6xp/view?usp=sharing"><img height="28" src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-0B5A45?style=flat-square" alt="Résumé" /></a>
-  <a href="https://www.linkedin.com/in/mehediislamripon/"><img height="28" src="https://img.shields.io/badge/LinkedIn-0B5A45?style=flat-square" alt="LinkedIn" /></a>
-  <a href="mailto:mehediislamripon@gmail.com?subject=Hello%20Mehedi,%20from%20GitHub"><img height="28" src="https://img.shields.io/badge/Email-0B5A45?style=flat-square" alt="Email" /></a>
+  <a href="https://mehediislamripon.is-a.dev/"><img height="48" src="img/button-portfolio.svg" alt="Portfolio" /></a>
+  <a href="https://drive.google.com/file/d/1o11O3P4HMP_PcnV477pmNVgR69uaL6xp/view?usp=sharing"><img height="48" src="img/button-resume.svg" alt="Résumé" /></a>
+  <a href="https://www.linkedin.com/in/mehediislamripon/"><img height="48" src="img/button-linkedin.svg" alt="LinkedIn" /></a>
+  <a href="mailto:mehediislamripon@gmail.com?subject=Hello%20Mehedi,%20from%20GitHub"><img height="48" src="img/button-email.svg" alt="Email" /></a>
 </p>
 
 ## Hi, I'm Mehedi 👋
@@ -32,7 +32,7 @@ Production platforms I've built and shipped:
 | **~1M**<br/>orders a month | **[Foodi](https://foodibd.com/)**<br/>Food and grocery delivery, with 1,500+ restaurants across 27 districts.<br/><sub>Next.js · TypeScript · Tailwind</sub> |
 | **260K+**<br/>visitors&nbsp;a&nbsp;month | **[Firsttrip](https://firsttrip.com/)**<br/>Online travel agency (B2C) for flights, hotels and visa assistance.<br/><sub>Next.js · TypeScript · Tailwind · SSR</sub> |
 | **3,500+**<br/>travel agents | **[Triplover](https://triplover.com/)**<br/>Online travel agency (B2B) for agent partners. The link opens their sign-in page.<br/><sub>Next.js · TypeScript · TanStack Query</sub> |
-| **Licensed** by<br/>Bangladesh&nbsp;Bank | **[Paynext](https://paynext.com.bd/)**<br/>Payment System Operator platform: admin and merchant panels, embedded checkout, link payments, settlements and audit trails.<br/><sub>Next.js · TypeScript · Tailwind · REST</sub> |
+| **End-to-end**<br/>payment flow | **[Paynext](https://paynext.com.bd/)**<br/>Payment platform with admin and merchant panels, embedded checkout, link payments, settlements and audit trails.<br/><sub>Next.js · TypeScript · Tailwind · REST</sub> |
 | **Ground-up**<br/>architecture | **[PocketX](https://pocketx.app/)**<br/>ERP covering sales, purchases, orders and quotations.<br/><sub>Next.js · TypeScript · GraphQL</sub> |
 
 ## Experience
