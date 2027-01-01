@@ -26,7 +26,7 @@ management, clean code, and SOLID principles.
 I've shipped production systems end-to-end, from architecture and API integration through to
 deployment and maintenance, for platforms serving hundreds of thousands of users.
 
-- 🏢 &nbsp;Currently a **Software Engineer at [TechnoNext Ltd.](https://technonext.com/)**, working on **US-Bangla Group's** travel tech and fintech products
+- 🏢 &nbsp;Currently a **Software Engineer at [US-Bangla Airlines](https://us-banglaairlines.com/)**. Previously at **[TechnoNext Ltd.](https://technonext.com/)**, working on **US-Bangla Group's** travel tech and fintech products
 - 🌍 &nbsp;Based in **Dhaka, Bangladesh**. Open to remote and onsite opportunities
 - 🎓 &nbsp;**B.Sc. in Computer Science &amp; Engineering**, Dhaka International University (2025)
 - 🧩 &nbsp;Into design systems, rendering performance and developer experience
@@ -76,28 +76,6 @@ Production platforms I've built and shipped:
 | **[Triplover](https://triplover.com/)** | B2B online travel agency for agent partners | **3,500+** travel agents | Next.js · TypeScript · TanStack Query |
 | **[Foodi](https://foodibd.com/)** | Food &amp; grocery delivery platform | **~1M** monthly orders · 1,500+ restaurants · 27 districts | Next.js · TypeScript · Tailwind |
 | **[PocketX](https://pocketx.app/)** | ERP solution architected from the ground up | Sales, purchases, orders &amp; quotations | Next.js · TypeScript · GraphQL |
-| **MaherChat** | WhatsApp CRM with live chat, ticketing, chatbot automation, and broadcasts | Real-time messaging via Meta API | React · Socket.IO · React Flow · AG Grid |
-
-**Highlights**
-
-- 🔐 Implemented full authentication, **role-based access control** and SSO across fintech admin and merchant panels
-- ⚡ Improved page speed by **60%** on a lightweight ERP, and cut load times **40%** by modernising front-end architecture
-- 💳 Integrated **Stripe** into a WhatsApp CRM with a complete payment-history audit trail
-- 🚢 Deployed and maintained staging and production environments on **DigitalOcean** (Nginx, Node.js, PM2)
-- 👀 Review teammates' code to uphold quality and best practices
-
----
-
-## 📌 Open source &amp; side projects
-
-| Repository | Description |
-| :-- | :-- |
-| **[Real-Time-Chat-Application](https://github.com/mehediislamripon/Real-Time-Chat-Application)** ⭐ | Modern real-time chat built with Express.js, Socket.IO and TypeScript |
-| **[Problem-solving-with-JavaScript](https://github.com/mehediislamripon/Problem-solving-with-JavaScript)** | A collection of notable JavaScript problems and solutions |
-| **[Uptime-Monitoring-API](https://github.com/mehediislamripon/Uptime-Monitoring-API)** | Uptime monitoring API written in raw Node.js, with no frameworks |
-| **[Typing-Game-JS](https://github.com/mehediislamripon/Typing-Game-JS)** | A small typing game in vanilla HTML, CSS, and JavaScript |
-
-> 📂 &nbsp;More on my **[repositories page](https://github.com/mehediislamripon?tab=repositories)**.
 
 ---
 
@@ -105,7 +83,8 @@ Production platforms I've built and shipped:
 
 | Role | Company | Period |
 | :-- | :-- | :-- |
-| Software Engineer | **TechnoNext Ltd.** (US-Bangla Group) | Dec 2024 – Present |
+| Software Engineer | **US-Bangla Airlines** | Dec 2026 – Present |
+| Software Engineer | **TechnoNext Ltd.** (US-Bangla Group) | Dec 2024 – Nov 2026 |
 | Software Developer | **Bdtask Limited** | Jan 2024 – Nov 2024 |
 | Junior Software Engineer | **Xeon Technology Limited** | Sep 2022 – Dec 2023 |
 
