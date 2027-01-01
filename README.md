@@ -1,120 +1,105 @@
-<h1 align="center">Hi, I'm Mehedi Islam Ripon 👋</h1>
-
 <p align="center">
-  <b>Software Engineer</b><br/>
-  Building large-scale web products with TypeScript, React, Next.js &amp; Node.js
+  <a href="https://mehediislamripon.is-a.dev/"><img src="img/boarding-pass.svg" width="100%" alt="Boarding pass for Mehedi Islam Ripon, software engineer in Dhaka, flying from DEV to PROD since 2022. Carry-on: TypeScript, React, Next.js and Node.js." /></a>
 </p>
 
 <p align="center">
-  <a href="https://mehediislamripon.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-Visit-4F46E5?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://drive.google.com/file/d/1o11O3P4HMP_PcnV477pmNVgR69uaL6xp/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View-0E75B6?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
-  <a href="https://www.linkedin.com/in/mehediislamripon/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:mehediislamripon@gmail.com?subject=Hello%20Mehedi,%20from%20GitHub"><img src="https://img.shields.io/badge/Email-Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://mehediislamripon.is-a.dev/"><img height="28" src="https://img.shields.io/badge/Portfolio-0B5A45?style=flat-square" alt="Portfolio" /></a>
+  <a href="https://drive.google.com/file/d/1o11O3P4HMP_PcnV477pmNVgR69uaL6xp/view?usp=sharing"><img height="28" src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-0B5A45?style=flat-square" alt="Résumé" /></a>
+  <a href="https://www.linkedin.com/in/mehediislamripon/"><img height="28" src="https://img.shields.io/badge/LinkedIn-0B5A45?style=flat-square" alt="LinkedIn" /></a>
+  <a href="mailto:mehediislamripon@gmail.com?subject=Hello%20Mehedi,%20from%20GitHub"><img height="28" src="https://img.shields.io/badge/Email-0B5A45?style=flat-square" alt="Email" /></a>
 </p>
 
----
+## Hi, I'm Mehedi 👋
 
-## 👨‍💻 About me
+<img align="right" width="340" src="img/developer-at-desk.webp" alt="Cartoon of a developer in a beanie, working on a laptop" />
 
-<img align="right" height="220" alt="Mehedi Islam Ripon" src="https://raw.githubusercontent.com/mehediislamripon/mehediislamripon/main/img/MehediIslamRipon.gif" />
+I'm a software engineer with **4+ years** of experience building web products for **travel, fintech, food delivery and CRM**. I specialise in TypeScript, React, Next.js and Node.js.
 
-Software Engineer with **4+ years** of experience building enterprise web applications across
-**travel tech (OTA), fintech, food delivery, and CRM**. I specialise in JavaScript, TypeScript,
-React.js and Next.js, with a strong command of SSR/CSR rendering strategies, modern state
-management, clean code, and SOLID principles.
+I've shipped production systems end to end, from architecture and API integration to deployment and maintenance, for platforms serving hundreds of thousands of users.
 
-I've shipped production systems end-to-end, from architecture and API integration through to
-deployment and maintenance, for platforms serving hundreds of thousands of users.
+I'm currently at **[US-Bangla Airlines](https://us-banglaairlines.com/)**. Before that I spent two years at **[TechnoNext Ltd.](https://technonext.com/)**, working on US-Bangla Group's travel and fintech products.
 
-- 🏢 &nbsp;Currently a **Software Engineer at [US-Bangla Airlines](https://us-banglaairlines.com/)**. Previously at **[TechnoNext Ltd.](https://technonext.com/)**, working on **US-Bangla Group's** travel tech and fintech products
-- 🌍 &nbsp;Based in **Dhaka, Bangladesh**. Open to remote and onsite opportunities
-- 🎓 &nbsp;**B.Sc. in Computer Science &amp; Engineering**, Dhaka International University (2025)
-- 🧩 &nbsp;Into design systems, rendering performance and developer experience
-- 🌐 &nbsp;Portfolio: **[mehediislamripon.is-a.dev](https://mehediislamripon.is-a.dev/)**
-- 📄 &nbsp;**[View my résumé →](https://drive.google.com/file/d/1o11O3P4HMP_PcnV477pmNVgR69uaL6xp/view?usp=sharing)**
-- 💬 &nbsp;Reach me at **mehediislamripon@gmail.com**
+- Based in **Dhaka, Bangladesh**, and open to remote and onsite opportunities
+- Into design systems, rendering performance and developer experience
+- **B.Sc. in Computer Science &amp; Engineering**, Dhaka International University (2025)
 
-<br clear="both"/>
-
----
-
-## 🛠️ Tech stack
-
-**Languages**
-
-[![TypeScript, JavaScript, HTML5, CSS3](https://skillicons.dev/icons?i=ts,js,html,css)](#)
-
-**Frontend**
-
-[![React, Next.js, Redux, TailwindCSS, Bootstrap, Material UI, Styled Components](https://skillicons.dev/icons?i=react,next,redux,tailwind,bootstrap,materialui,styledcomponents)](#)
-
-**Backend &amp; Data**
-
-[![Node.js, Express, MongoDB, PostgreSQL, GraphQL](https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,graphql)](#)
-
-**DevOps &amp; Tooling**
-
-[![Git, GitHub, Nginx, Linux, Vercel, VS Code, Postman, Figma](https://skillicons.dev/icons?i=git,github,nginx,linux,vercel,vscode,postman,figma)](#)
-
-<table>
-<tr><td><b>Also working with</b></td><td>TanStack Query · Socket.IO · React Flow · AG Grid · Axios · Context API · JWT Auth · REST</td></tr>
-<tr><td><b>Rendering &amp; performance</b></td><td>SSR · CSR · Code splitting · Caching · SEO</td></tr>
-<tr><td><b>Practices</b></td><td>Clean Code · SOLID · Agile / Scrum · Code review</td></tr>
-<tr><td><b>Infrastructure</b></td><td>DigitalOcean · Nginx · PM2</td></tr>
-</table>
-
----
-
-## 🚀 Featured work
+## Featured work
 
 Production platforms I've built and shipped:
 
-| Project | What it is | Scale | Stack |
-| :-- | :-- | :-- | :-- |
-| **[Paynext](https://paynext.com.bd/)** | Payment System Operator platform licensed by Bangladesh Bank, with admin &amp; merchant panels plus customer checkout | Link payments, embedded checkout, settlements &amp; audit trails | Next.js · TypeScript · Tailwind · REST |
-| **[Firsttrip](https://firsttrip.com/)** | B2C online travel agency for flights, hotels and visa assistance | **260K+** monthly visitors | Next.js · TypeScript · Tailwind · SSR |
-| **[Triplover](https://triplover.com/)** | B2B online travel agency for agent partners | **3,500+** travel agents | Next.js · TypeScript · TanStack Query |
-| **[Foodi](https://foodibd.com/)** | Food &amp; grocery delivery platform | **~1M** monthly orders · 1,500+ restaurants · 27 districts | Next.js · TypeScript · Tailwind |
-| **[PocketX](https://pocketx.app/)** | ERP solution architected from the ground up | Sales, purchases, orders &amp; quotations | Next.js · TypeScript · GraphQL |
+| At a glance | Product |
+| :-- | :-- |
+| **~1M**<br/>orders a month | **[Foodi](https://foodibd.com/)**<br/>Food and grocery delivery, with 1,500+ restaurants across 27 districts.<br/><sub>Next.js · TypeScript · Tailwind</sub> |
+| **260K+**<br/>visitors&nbsp;a&nbsp;month | **[Firsttrip](https://firsttrip.com/)**<br/>Online travel agency (B2C) for flights, hotels and visa assistance.<br/><sub>Next.js · TypeScript · Tailwind · SSR</sub> |
+| **3,500+**<br/>travel agents | **[Triplover](https://triplover.com/)**<br/>Online travel agency (B2B) for agent partners. The link opens their sign-in page.<br/><sub>Next.js · TypeScript · TanStack Query</sub> |
+| **Licensed** by<br/>Bangladesh&nbsp;Bank | **[Paynext](https://paynext.com.bd/)**<br/>Payment System Operator platform: admin and merchant panels, embedded checkout, link payments, settlements and audit trails.<br/><sub>Next.js · TypeScript · Tailwind · REST</sub> |
+| **Ground-up**<br/>architecture | **[PocketX](https://pocketx.app/)**<br/>ERP covering sales, purchases, orders and quotations.<br/><sub>Next.js · TypeScript · GraphQL</sub> |
 
----
+## Experience
 
-## 💼 Experience
+| Period | Role |
+| :-- | :-- |
+| Dec 2026 – Present | **US-Bangla Airlines**<br/>Software Engineer |
+| Dec 2024 – Nov 2026 | **TechnoNext Ltd.** (US-Bangla Group)<br/>Software Engineer |
+| Jan 2024 – Nov 2024 | **Bdtask Limited**<br/>Software Developer |
+| Sep 2022 – Dec 2023 | **Xeon Technology Limited**<br/>Junior Software Engineer |
 
-| Role | Company | Period |
-| :-- | :-- | :-- |
-| Software Engineer | **US-Bangla Airlines** | Dec 2026 – Present |
-| Software Engineer | **TechnoNext Ltd.** (US-Bangla Group) | Dec 2024 – Nov 2026 |
-| Software Developer | **Bdtask Limited** | Jan 2024 – Nov 2024 |
-| Junior Software Engineer | **Xeon Technology Limited** | Sep 2022 – Dec 2023 |
+## Tech stack
 
----
+**Frontend**
 
-## 📊 GitHub stats
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,next,redux,tailwind,materialui,styledcomponents,bootstrap,html,css&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,next,redux,tailwind,materialui,styledcomponents,bootstrap,html,css&theme=light" alt="TypeScript, JavaScript, React, Next.js, Redux, Tailwind CSS, Material UI, Styled Components, Bootstrap, HTML5, CSS3" />
+</picture>
+
+TanStack Query · Context API · Axios · React Flow · AG Grid · SSR and CSR · code splitting · caching · SEO
+
+**Backend and data**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express,graphql,postgres,mongodb&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,graphql,postgres,mongodb&theme=light" alt="Node.js, Express, GraphQL, PostgreSQL, MongoDB" />
+</picture>
+
+REST · JWT auth · Socket.IO
+
+**Infrastructure and tools**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux,nginx,vercel,git,github,postman,figma,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=linux,nginx,vercel,git,github,postman,figma,vscode&theme=light" alt="Linux, Nginx, Vercel, Git, GitHub, Postman, Figma, VS Code" />
+</picture>
+
+DigitalOcean · PM2
+
+**How I work**
+
+Clean code · SOLID · code review · Agile / Scrum
+
+## GitHub activity
 
 <p align="center">
-  <img alt="Mehedi's GitHub streak" src="https://streak-stats.demolab.com/?user=mehediislamripon&theme=tokyonight&hide_border=true" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mehediislamripon&theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mehediislamripon&theme=github" alt="Mehedi's GitHub contributions over the past year" />
+  </picture>
 </p>
 
 <p align="center">
-  <img alt="Profile details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mehediislamripon&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img width="49%" alt="Repos per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mehediislamripon&theme=tokyonight" />
-  <img width="49%" alt="Most commit language" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mehediislamripon&theme=tokyonight" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=mehediislamripon&hide_border=true&background=00000000&stroke=3D444D&ring=3FB68B&fire=F42A41&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=3FB68B&sideLabels=F0F6FC&dates=9198A1" />
+    <img src="https://streak-stats.demolab.com/?user=mehediislamripon&hide_border=true&background=00000000&stroke=D1D9E0&ring=0B5A45&fire=F42A41&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0B5A45&sideLabels=1F2328&dates=59636E" alt="Mehedi's GitHub contribution streak" />
+  </picture>
 </p>
 
 ---
 
 <p align="center">
   <b>Open to collaborating on interesting web projects and to new opportunities.</b><br/>
-  <a href="https://mehediislamripon.is-a.dev/">Portfolio</a> ·
-  <a href="mailto:mehediislamripon@gmail.com?subject=Hello%20Mehedi,%20from%20GitHub">mehediislamripon@gmail.com</a> ·
-  <a href="https://www.linkedin.com/in/mehediislamripon/">LinkedIn</a> ·
-  <a href="https://drive.google.com/file/d/1o11O3P4HMP_PcnV477pmNVgR69uaL6xp/view?usp=sharing">Résumé</a>
+  <a href="mailto:mehediislamripon@gmail.com?subject=Hello%20Mehedi,%20from%20GitHub">mehediislamripon@gmail.com</a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mehediislamripon&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=mehediislamripon&label=Profile%20views&color=0B5A45&style=flat" alt="Profile views" />
 </p>
