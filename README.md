@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://mehediislamripon.is-a.dev/"><img height="48" src="img/button-portfolio.svg" alt="Portfolio" /></a>
-  <a href="https://drive.google.com/file/d/1o11O3P4HMP_PcnV477pmNVgR69uaL6xp/view?usp=sharing"><img height="48" src="img/button-resume.svg" alt="Résumé" /></a>
-  <a href="https://www.linkedin.com/in/mehediislamripon/"><img height="48" src="img/button-linkedin.svg" alt="LinkedIn" /></a>
-  <a href="mailto:mehediislamripon@gmail.com?subject=Hello%20Mehedi,%20from%20GitHub"><img height="48" src="img/button-email.svg" alt="Email" /></a>
+  <a href="https://mehediislamripon.is-a.dev/"><picture><source media="(min-width: 1012px)" srcset="img/button-portfolio.svg" /><img src="img/button-portfolio-small.svg" alt="Portfolio" /></picture></a>
+  <a href="https://drive.google.com/file/d/1o11O3P4HMP_PcnV477pmNVgR69uaL6xp/view?usp=sharing"><picture><source media="(min-width: 1012px)" srcset="img/button-resume.svg" /><img src="img/button-resume-small.svg" alt="Résumé" /></picture></a>
+  <a href="https://www.linkedin.com/in/mehediislamripon/"><picture><source media="(min-width: 1012px)" srcset="img/button-linkedin.svg" /><img src="img/button-linkedin-small.svg" alt="LinkedIn" /></picture></a>
+  <a href="mailto:mehediislamripon@gmail.com?subject=Hello%20Mehedi,%20from%20GitHub"><picture><source media="(min-width: 1012px)" srcset="img/button-email.svg" /><img src="img/button-email-small.svg" alt="Email" /></picture></a>
 </p>
 
 ## Hi, I'm Mehedi 👋
